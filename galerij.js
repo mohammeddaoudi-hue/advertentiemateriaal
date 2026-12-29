@@ -10,8 +10,6 @@ function filter(){
     a.hidden=key!=='alles'&&!a.dataset.f.split(' ').includes(key);
     return !a.hidden;
   });
-  if(key==='ab')current.sort((a,b)=>a.dataset.pair-b.dataset.pair||a.dataset.name.localeCompare(b.dataset.name));
-  grid.classList.toggle('pair',key==='ab');
   grid.append(...current);
 }
 function show(n){

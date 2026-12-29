@@ -14,7 +14,6 @@ nav a{font-size:15px;letter-spacing:-.02em;border-radius:100px;padding:10px 17px
 nav a:hover{background:#e8e8e5}
 nav [aria-current]{background:#ffce00}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding-bottom:48px}
-.grid.pair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin:auto}
 .tile{display:block;border-radius:10px;overflow:hidden;background:#e8e8e5;box-shadow:0 0 0 1px #12131010,0 3px 9px #1112;cursor:zoom-in;transition:transform .19s,box-shadow .19s}
 @media(hover:hover){.tile:hover{transform:translateY(-3px);box-shadow:0 8px 24px #12131023}}
 .tile img{width:100%;height:auto;display:block}
